@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="content" content="Music Player | devChallenges.io" />
+  <meta name="author" content="Alexander Otoo" />
+  <meta name="description" content="This is a music player challenge from devChallenges.io" />
+  <meta name="keywords" content="HTML, CSS, JavaScript, music player, devChallenges.io" />
+
+  <link rel="icon" href="resources/favicon.ico" type="image/x-icon" sizes="96x96" />
+  <link rel="stylesheet" href="style.css">
+  <title>Music Player | devChallenges.io</title>
+
+</head>
+
+<body>
+  <main>
+    <figure>
+      <div id="cover-container">
+        <img alt="cover" id="cover">
+      </div>
+      <figcaption id="title"></figcaption>
+      <figcaption id="artist"></figcaption>
+    </figure>
+
+    <div class="progress-container">
+      <div id="duration">
+        <span id="current-time">0:00</span>
+        <span id="total-duration">0:00</span>
+      </div>
+      <div class="progress-bar-container">
+        <div class="progress-bar">
+          <div class="progress"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <img src="resources/Stop_and_play_fill-1.svg" alt="play-previous" id="reverse">
+      <div class="pause-play" id="play-pause"><img class="play" alt="play-pause"></div>
+      <img src="resources/Stop_and_play_fill.svg" alt="play-next" id="forward">
+    </div>
+
+  </main>
+  <audio id="audio-element"></audio>
+
+  <div class="author-info">
+    Coded by <a href="#">Alexander Otoo</a> | Challenge by
+    <a href="https://www.devchallenges.io?ref=challenge" target="_blank">devChallenges.io</a>.
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

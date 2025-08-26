@@ -1,0 +1,119 @@
+    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        height: 100vh;
+        background-image: url("resources/gradient-bg.jpg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        font-family: 'inter', sans-serif;
+      }
+
+      .author-info {
+        font-size: 14px;
+        text-align: center;
+        margin-top: 16px;
+        color: rgb(55, 65, 81);
+      }
+
+      .author-info a {
+        text-decoration: none;
+      }
+      main{
+        height: 550px;
+        width:350px;
+        background-color: #121826a6;
+        border-radius: 20px;
+        margin: 100px auto 80px auto;
+        padding:20px;
+      }
+
+#cover-container{
+  width:100%;
+  height:300px;
+  background-color: royalblue;
+  border-radius: 15px;
+}
+#cover{
+  height: 100%;
+  width: 100%;
+  border-radius: 15px;
+}
+#title{
+  color:#E5E7EB;
+  font-size: 1rem;
+  font-weight: 500;
+margin-top: 20px;
+  text-align: center;
+  width:auto;
+}
+#artist{
+  color:#4D5562;
+  font-size: 0.75rem;
+  font-weight: 400;
+  margin-top: 5px;
+  text-align: center;
+  width:auto;
+}
+#duration{
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  flex-direction: row;
+}
+.progress-container{
+  width:100%;
+  margin: 40px 0;
+  font-size: 0.625rem;
+  color: #4D5562;
+  font-weight: 300;
+
+}
+.controls{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap:10px;
+}
+.pause-play{
+  height: 50px;
+  width:50px;
+  border-radius: 50px;
+  background-color: #C93B76;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 5px;
+  background-color: #4D5562;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.progress {
+  height: 100%;
+  background-color: #C93B76;
+  border-radius: 5px;
+  width: 0%;
+  transition: width 0.1s ease;
+}
+      @media screen and (max-width: 400px) {
+        main {
+          margin-top: 30px;
+        }
+      }
